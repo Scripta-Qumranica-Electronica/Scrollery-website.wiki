@@ -1,5 +1,40 @@
 # Signs Proper
 
+## Add Sign
+
+## Remove Sign
+
+**standalone**
+```json
+{
+  "SESSION_ID": "{INSERT_SESSION_ID}",
+  "transaction": "removeSigns",
+  "scroll_version_id":"808",
+  "sign_id":[
+    998112,
+    998113
+    ... etc
+  ]
+}
+```
+
+**as a batch**
+```json
+{
+  "SESSION_ID": "{INSERT_SESSION_ID}",
+  "requests": {
+     "0":{
+        "transaction":"removeSigns",
+        "scroll_version_id":"808",
+        "sign_id":[
+          998112
+          998113
+          ... etc
+        ]
+     }
+  }
+}
+```
 
 # Sign Attributes
 ```json
