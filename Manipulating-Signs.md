@@ -2,6 +2,45 @@
 
 ## Add Sign
 
+**standalone**
+```json
+{
+  "SESSION_ID": "{INSERT_SESSION_ID}",
+  "transaction": "addSigns",
+  "signs":
+    [
+      {
+        "sign": "א",
+        "previous_sign_id": 7,
+        "uuid": "{INSERT_YOUR_SIGN_UUID}",
+        "next_sign_id": 6
+      },
+      ...
+    ]
+}
+```
+
+**as a batch**
+```json
+{
+  "SESSION_ID": "{INSERT_SESSION_ID}",
+  "requests": {
+     "0":{
+      "transaction": "addSigns",
+      "signs":[
+        {
+          "sign": "א",
+          "previous_sign_id": 7,
+          "uuid": "{INSERT_YOUR_SIGN_UUID}",
+          "next_sign_id": 6
+        },
+        ...
+      ]
+    }, ...
+  }
+}
+```
+
 ## Remove Sign
 
 **standalone**
