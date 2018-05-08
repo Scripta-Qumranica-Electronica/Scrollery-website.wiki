@@ -95,3 +95,39 @@
   ]
 }
 ```
+
+# Add variant sign char value
+```json
+{
+  "SESSION_ID": "{INSERT_SESSION_ID}",
+  "transaction": "addSignCharVariant",
+  "scroll_version_id": 1606,
+  "sign_id": 7867,
+  "character": "ג",
+  "main": 0
+}
+```
+
+# Remove sign char value
+```json
+{
+  "SESSION_ID": "{INSERT_SESSION_ID}",
+  "transaction": "removeSignChar",
+  "scroll_version_id": 1606,
+  "sign_char_id": 7867,
+}
+```
+
+# Add ROI
+```json
+{
+  "SESSION_ID": "{INSERT_SESSION_ID}",
+  "transaction": "addROI",
+  "scroll_version_id": 1606,
+  "sign_char_id": 7867,
+  "poly": {A GEOJSON Multipolygon},
+  "transform_matrix": {A JSON transform matrix},
+  "values_set": 1,
+  "exceptional": 0
+}
+```
